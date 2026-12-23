@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Esra! 👋
 
-<!--
-**Seletria/Seletria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring QA Automation Engineer | Software Developer
 
-Here are some ideas to get you started:
+I'm transitioning into software development with a strong focus on **Quality Assurance and Test Automation**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring how applications work, identifying potential issues, and building reliable software through testing.
+
+### 🧪 QA & Test Automation
+
+- Playwright (JavaScript)
+- API Testing
+- Cypress
+- REST Assured (Java)
+- Appium (Learning)
+- Postman
+
+### 💻 Development & Technologies
+
+- JavaScript
+- React
+- Java
+- SQL / PostgreSQL
+- HTML & CSS
+
+### 🛠 Tools & Workflow
+
+- Git & GitHub
+- GitHub Actions
+- Docker
+- VS Code
+- IntelliJ IDEA
+
+### 📌 Featured Projects
+
+- [spec-first-users-api](https://github.com/Seletria/spec-first-users-api) – API development and automated testing.
+- [recipe-ui-react](https://github.com/Seletria/recipe-ui-react) – React-based recipe application.
+
+### 🌱 Currently Learning
+
+- Advanced API Testing
+- Playwright Automation
+- Test Architecture & Design Patterns
+- Database Testing
+
+### 📫 Connect with me
+
+- GitHub: [@Seletria](https://github.com/Seletria)
+- Linkedin: (www.linkedin.com/in/esra-kocaoglu-5b29123aa)
